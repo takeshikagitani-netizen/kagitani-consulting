@@ -75,8 +75,9 @@ font_med = get_font(34)
 font_small = get_font(26)
 font_num = get_font(72)
 
-# 上：肩書ラベル（ゴールド）
-draw.text((TX, 70), '後継社長専門の、幹部づくり屋。', font=font_small, fill=GOLD2)
+# 上：何屋かの一言（ゴールド・2026-12-06 鍵谷確定。1行に入らないので2行）
+draw.text((TX, 36), '社長を週休5日にして', font=font_small, fill=GOLD2)
+draw.text((TX, 70), '利益を倍増させるコンサルタント', font=font_small, fill=GOLD2)
 
 # サイト名（大）
 draw.text((TX, 110), '鍵谷 健', font=font_big, fill=WHITE)
